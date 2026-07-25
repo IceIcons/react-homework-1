@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #eef2f7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+.container > div {
+  margin-bottom: 40px;
+}
+
+.greeting-wrapper {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.greeting-wrapper div {
+  flex: 1;
+  min-width: 220px;
+  background: linear-gradient(135deg, #74b9ff, #0984e3);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.student_cards-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.student_cards-wrapper div {
+  background: white;
+  border-left: 6px solid #00b894;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.click_btn-wrapper {
+  text-align: center;
+}
+
+.click_btn-wrapper button {
+  padding: 14px 28px;
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.fruits-wrapper {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.fruits-wrapper h2 {
+  background: #ffeaa7;
+  color: #2d3436;
+  padding: 12px 20px;
+  border-radius: 30px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-list h2 {
+  background: white;
+  border-left: 6px solid #fdcb6e;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.students_res-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.students_res-wrapper h2 {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  border-left: 6px solid #00cec9;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.movie_cards-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.movie_cards-wrapper div {
+  background: linear-gradient(135deg, #6c5ce7, #341f97);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.games-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.completed-card {
+  background: #d4f8d4;
+  border: 3px solid #2ecc71;
+  color: #145a32;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(46, 204, 113, 0.25);
+  transition: 0.3s;
+}
+
+.completed-card h2::before {
+  content: "✔ ";
+  color: green;
+}
+
+.uncompleted-card {
+  background: #ffd6d6;
+  border: 3px solid #e74c3c;
+  color: #7b241c;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(231, 76, 60, 0.25);
+  transition: 0.3s;
+}
+
+.uncompleted-card h2::before {
+  content: "✖ ";
+  color: red;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-bottom: 8px;
+}
+
+h3,
+h4 {
+  font-weight: normal;
+}
