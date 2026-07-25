@@ -48,7 +48,6 @@ body {
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
-  transition: 0.3s;
 }
 
 .click_btn-wrapper {
@@ -63,7 +62,6 @@ body {
   border-radius: 8px;
   cursor: pointer;
   font-size: 18px;
-  transition: 0.3s;
 }
 
 .fruits-wrapper {
@@ -120,7 +118,6 @@ body {
   padding: 20px;
   border-radius: 12px;
   text-align: center;
-  transition: 0.3s;
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
 }
 
@@ -137,7 +134,6 @@ body {
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 5px 12px rgba(46, 204, 113, 0.25);
-  transition: 0.3s;
 }
 
 .completed-card h2::before {
@@ -152,7 +148,6 @@ body {
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 5px 12px rgba(231, 76, 60, 0.25);
-  transition: 0.3s;
 }
 
 .uncompleted-card h2::before {
