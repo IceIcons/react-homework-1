@@ -28,7 +28,7 @@ body {
 .greeting-wrapper div {
   flex: 1;
   min-width: 220px;
-  background: linear-gradient(135deg, #74b9ff, #0984e3);
+  background: #74b9ff;
   color: white;
   padding: 20px;
   border-radius: 12px;
@@ -113,7 +113,7 @@ body {
 }
 
 .movie_cards-wrapper div {
-  background: linear-gradient(135deg, #6c5ce7, #341f97);
+  background: #6c5ce7;
   color: white;
   padding: 20px;
   border-radius: 12px;
